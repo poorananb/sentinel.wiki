@@ -9,27 +9,27 @@ Please follow the naming conventions strictly. This is a collaborative project i
  Use 2 spaces for all indentation which is mostly the accepted Ruby convention for formatting.
 ## Model Naming convention:
 
-Table: orgs
-Class: Org
-File: /app/models/org.rb
-Primary Key: id
-Foreign Key: 
-Link Tables: 
+Table: orgs  
+Class: Org  
+File: /app/models/org.rb  
+Primary Key: id  
+Foreign Key:   
+Link Tables:   
 
 ## Controller Naming Convention
 
-Class: OrgsController
-File: /app/controllers/orgs_controller.rb
+Class: OrgsController  
+File: /app/controllers/orgs_controller.rb  
 Layout: /app/layouts/orgs.html.erb
 
 ## View Naming Convention
 
-Helper: /app/helpers/orgs_helper.rb
-Helper Module: OrgsHelper
-Views: /app/views/orgs/… (list.html.erb for example)
+Helper: /app/helpers/orgs_helper.rb  
+Helper Module: OrgsHelper  
+Views: /app/views/orgs/… (list.html.erb for example)  
 
 ## Tests Naming Convention
 
-Unit: /test/unit/org_test.rb
-Functional: /test/functional/orgs_controller_test.rb
+Unit: /test/unit/org_test.rb  
+Functional: /test/functional/orgs_controller_test.rb  
 Fixtures: /test/fixtures/orgs.yml
