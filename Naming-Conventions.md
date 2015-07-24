@@ -1,4 +1,4 @@
-                                    # Naming convention and code formatting
+# Naming convention and code formatting
 
 ***
 
@@ -7,7 +7,7 @@ Please follow the naming conventions strictly. This is a collaborative project i
 ## Code Formatting
 
  Use 2 spaces for all indentation which is mostly the accepted Ruby convention for formatting.
-## # Model Naming convention:
+## Model Naming convention:
 
 Table: orgs
 Class: Org
@@ -16,19 +16,19 @@ Primary Key: id
 Foreign Key: 
 Link Tables: 
 
-## # Controller Naming Convention
+## Controller Naming Convention
 
 Class: OrgsController
 File: /app/controllers/orgs_controller.rb
 Layout: /app/layouts/orgs.html.erb
 
-View Naming Convention
+## View Naming Convention
 
 Helper: /app/helpers/orgs_helper.rb
 Helper Module: OrgsHelper
 Views: /app/views/orgs/… (list.html.erb for example)
 
-Tests Naming Convention
+## Tests Naming Convention
 
 Unit: /test/unit/org_test.rb
 Functional: /test/functional/orgs_controller_test.rb
