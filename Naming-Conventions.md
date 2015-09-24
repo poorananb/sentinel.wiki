@@ -16,11 +16,15 @@ Primary Key: id
 Foreign Key:   
 Link Tables:   
 
+Example command :  rails generate model milestone org_code:string client_code:string key:string
+
 ## Controller Naming Convention
 
 Class: OrgsController  
 File: /app/controllers/orgs_controller.rb  
 Layout: /app/layouts/orgs.html.erb
+
+Example command : rails generate controller milestones
 
 ## View Naming Convention
 
